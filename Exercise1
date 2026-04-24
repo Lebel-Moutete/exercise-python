@@ -1,0 +1,61 @@
+# *Python Fundamentals*
+
+
+# *Topics: Variables, Lists, Tuples, & Built-in Functions*
+
+*# Section 1: Lists (Methods & Slicing)*
+
+list_market= ["Yam", "Tomato", "Onion"]
+print(list_market)
+list_market.append ("Fish")
+print(list_market)
+
+
+grades= [80, 90, 70]
+grades.insert(0, "85")
+print(grades)
+
+
+gadgets = ["Laptop", "Phone", "Tablet", "Phone"]
+gadgets.remove("Phone")
+
+gadgets = ["Laptop", "Phone", "Tablet", "Phone"]
+gadgets.remove("Phone")
+
+
+list_votes = ["Yes", "No", "Yes", "Yes", "No"]
+print(list_votes.count("Yes"))
+
+
+alphabetical_list= ["a", "b", "c", "d", "e", "f"]
+print(alphabetical_list[2:5])
+
+students = ["Kofi", "Ama", "Yaw"]
+students.reverse ()
+print(students)
+
+
+list_a = ["1", "2"]
+list_b = ["3", "4"]
+list_b.extend(list_a)
+print(list_a) 
+
+
+city = ["Accra", "Kumasi", "Temale"]
+city.remove ("Temale")
+print(city)
+
+
+items = ["Pen", "Ruler", "Eraser"]
+print(items.index("Ruler"))
+
+
+# Exercise2
+
+student_info = ("Araba", 20)
+student_info[1] = 21
+
+
+data = (10, 20, 10, 30, 10)
+
+print(data.count(10))  # 3
